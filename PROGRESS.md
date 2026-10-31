@@ -20,10 +20,10 @@ Berdasarkan PRD Mohef ToolHub V1.
 
 ## FASE 1: Halaman Utama & Navigasi (P0)
 - [x] 1.1 Home / Dashboard (Hero section, search tools, kategori tools, daftar tools populer, recently used)
-- [ ] 1.2 Integrasi Recently Used Tools di Home Page (Penyempurnaan & testing flow)
-- [ ] 1.3 Penyempurnaan Tools Directory Page (`/tools`)
-- [ ] 1.4 Verifikasi navigasi & halaman About / Privacy (`/about`)
-- [ ] 1.5 Verifikasi 404 Not Found Page (`/*`)
+- [x] 1.2 Integrasi Recently Used Tools di Home Page (Penyempurnaan & testing flow)
+- [x] 1.3 Penyempurnaan Tools Directory Page (`/tools`)
+- [x] 1.4 Verifikasi navigasi & halaman About / Privacy (`/about`)
+- [x] 1.5 Verifikasi 404 Not Found Page (`/*`)
 
 ---
 
